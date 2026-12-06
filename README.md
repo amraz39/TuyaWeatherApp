@@ -14,6 +14,8 @@ A private Windows desktop dashboard for a Tuya / Smart Life weather station. It 
 - Experimental battery indicators for the main unit and selected outdoor sensor.
 - Windows-protected Tuya credentials and a read-only cloud-property request.
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="weather_station.jpg" alt="Weather station" width="400">
+
 ## Start on Windows
 
 Place the project in a folder your Windows user can write to, such as Documents. If a built **WeatherStation.exe** is present, double-click it; it does not require Python. Otherwise install Python 3.11 or later with Tkinter, then double-click **Start-Weather-Station.bat**. The batch launcher installs missing packages from `requirements.txt` into the Python environment selected by `python`; make sure that command selects Python 3.11 or later.
