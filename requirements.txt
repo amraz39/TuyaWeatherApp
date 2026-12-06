@@ -1,0 +1,6 @@
+tuya-device-sharing-sdk==0.2.15
+tinytuya==1.21.2
+qrcode[pil]>=7.4,<9
+requests>=2.32.4
+urllib3>=2.5.0
+Pillow>=13.0.0

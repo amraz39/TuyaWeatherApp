@@ -1,0 +1,22 @@
+# Private credentials, location, station metadata and local measurement history.
+data/
+
+# Python and local environment files.
+__pycache__/
+*.py[cod]
+.venv/
+.build-venv*/
+venv/
+.env
+*.log
+*.sqlite*
+tinytuya.json
+devices.json
+tuya-raw.json
+snapshot.json
+build/
+dist/
+*.spec
+!WeatherStation.spec
+*.exe
+*.csv
