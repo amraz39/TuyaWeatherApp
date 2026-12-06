@@ -2,7 +2,7 @@
 
 A private Windows desktop dashboard for a Tuya / Smart Life weather station. It displays indoor and outdoor temperature and humidity in a readable dark interface, records local trends, and shows an optional five-day forecast.
 
-
+![Python](https://img.shields.io/badge/Python-3.11%2B-blue) ![Platform](https://img.shields.io/badge/Platform-Windows-4b9fea) ![Version](https://img.shields.io/badge/Version-1.4.2-62bea3)
 
 ## Features
 
@@ -109,6 +109,3 @@ Security maintenance requires keeping Windows, Python, OpenSSL and dependencies 
 - Forecast icons are bundled with the project in `weather-icons/`.
 
 See the individual dependencies and providers for their licenses, policies, and usage limits.
-#   T u y a W e a t h e r A p p 
- 
- 
