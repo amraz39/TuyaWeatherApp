@@ -100,7 +100,7 @@ If migrating from an older version that stored data in `%LOCALAPPDATA%\WeatherSt
 
 The app does not intentionally add telemetry. It is not a network sandbox. Tuya, Open-Meteo, OpenStreetMap, Python dependencies, and Windows have not been independently audited. Review the source and dependencies before use.
 
-Security maintenance requires keeping Windows, Python, OpenSSL and dependencies updated and rebuilding the executable. A package vulnerability scan does not audit Python itself or prove the application secure. The current locally built executable uses the installed Python 3.11.4 and its OpenSSL 1.1.1u runtime; these are outdated. Rebuild with a current supported Python release and its current OpenSSL before relying on this build for production use. Exported CSV, preferences, forecast cache and history are not encrypted.
+Security maintenance requires keeping Windows, Python, OpenSSL and dependencies updated and rebuilding the executable. A package vulnerability scan does not audit Python itself or prove the application secure. The current locally built executable uses the installed Python 3.11.4 and its OpenSSL 1.1.1u runtime. Rebuild with a current supported Python release and its current OpenSSL before relying on this build for production use. Exported CSV, preferences, forecast cache and history are not encrypted.
 
 ## Dependencies and attribution
 
